@@ -17,7 +17,7 @@ const alerts = [
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden" id="hero">
+    <section className="relative h-screen flex items-center overflow-hidden" id="hero">
       <div className="absolute inset-0 grid-bg" />
       <div className="absolute inset-0 hero-glow" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-emerald-700/10 rounded-full blur-3xl animate-pulse-glow" />
